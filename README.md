@@ -20,12 +20,12 @@
 ### 🎬 CineFinder
 An Android application for browsing movies, viewing movie details, managing favorite movies, and handling user accounts.
 
-**Technologies:** Kotlin, Android Studio, XML, SQLite
+**Technologies:** Kotlin, Android Studio,SQLite
 
 ### 🎓 UTCCMoment
 A student activity management website that allows students to explore activities, register for events, track accumulated activity hours, and share reviews.
 
-**Technologies:** Java *(add other technologies you actually used)*
+**Technologies:** Java, MongoDB
 
 ## 📫 Contact Me
 
