@@ -1,16 +1,33 @@
-## Hi there 👋
 
-<!--
-**fangsunisa/fangsunisa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Sunisa! 👋
 
-Here are some ideas to get you started:
+🎓 Computer Science Student at the University of the Thai Chamber of Commerce (UTCC)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in programming, technology, and software development.
+
+🌱 Always eager to learn new technologies and improve my technical skills.
+
+## 🛠️ Skills & Technologies
+
+- **Programming Languages:** Java, Kotlin, JavaScript
+- **Web Development:** HTML, CSS
+- **Mobile Development:** Flutter, Android Studio
+- **Databases:** MySQL, MongoDB
+- **Design Tools:** Figma
+
+## 🚀 Projects
+
+### 🎬 CineFinder
+An Android application for browsing movies, viewing movie details, managing favorite movies, and handling user accounts.
+
+**Technologies:** Kotlin, Android Studio, XML, SQLite
+
+### 🎓 UTCCMoment
+A student activity management website that allows students to explore activities, register for events, track accumulated activity hours, and share reviews.
+
+**Technologies:** Java *(add other technologies you actually used)*
+
+## 📫 Contact Me
+
+- Email: sunisa.aswork@gmail.com
+- GitHub: [@fangsunisa](https://github.com/fangsunisa)
