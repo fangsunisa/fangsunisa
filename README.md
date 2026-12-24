@@ -21,15 +21,18 @@ A remote physical therapy web application for clinicians to manage patients, exe
 
 **Technologies:** TypeScript, React, Node.js, MySQL, Flutter, Dart, MediaPipe
 
-### 🎬 CineFinder
-An Android application for browsing movies, viewing movie details, managing favorite movies, and handling user accounts.
-
-**Technologies:** Kotlin, Android Studio, SQLite
 
 ### 🎓 UTCCMoment
 A student activity management website that allows students to explore activities, register for events, track accumulated activity hours, and share reviews.
 
 **Technologies:** Java, MongoDB
+
+
+### 🎬 CineFinder
+An Android application for browsing movies, viewing movie details, managing favorite movies, and handling user accounts.
+
+**Technologies:** Kotlin, Android Studio, SQLite
+
 
 ## 📫 Contact Me
 
