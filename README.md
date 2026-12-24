@@ -1,4 +1,3 @@
-
 # Hi there, I'm Sunisa! 👋
 
 🎓 Computer Science Student at the University of the Thai Chamber of Commerce (UTCC)
@@ -9,18 +8,23 @@
 
 ## 🛠️ Skills & Technologies
 
-- **Programming Languages:** Java, Kotlin, JavaScript
-- **Web Development:** HTML, CSS
+- **Programming Languages:** Java, Kotlin, JavaScript, TypeScript
+- **Web Development:** HTML, CSS, React, Node.js
 - **Mobile Development:** Flutter, Android Studio
 - **Databases:** MySQL, MongoDB
 - **Design Tools:** Figma
 
 ## 🚀 Projects
 
+### 🏥 ReMotion Rehab
+A remote physical therapy web application for clinicians to manage patients, exercise libraries, and rehabilitation progress, integrated with a Flutter mobile app (pose detection) and a Node.js REST API.
+
+**Technologies:** TypeScript, React, Node.js, MySQL, Flutter, Dart
+
 ### 🎬 CineFinder
 An Android application for browsing movies, viewing movie details, managing favorite movies, and handling user accounts.
 
-**Technologies:** Kotlin, Android Studio,SQLite
+**Technologies:** Kotlin, Android Studio, SQLite
 
 ### 🎓 UTCCMoment
 A student activity management website that allows students to explore activities, register for events, track accumulated activity hours, and share reviews.
