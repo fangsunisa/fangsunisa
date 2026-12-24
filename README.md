@@ -19,7 +19,7 @@
 ### 🏥 ReMotion Rehab
 A remote physical therapy web application for clinicians to manage patients, exercise libraries, and rehabilitation progress, integrated with a Flutter mobile app (pose detection) and a Node.js REST API.
 
-**Technologies:** TypeScript, React, Node.js, MySQL, Flutter, Dart
+**Technologies:** TypeScript, React, Node.js, MySQL, Flutter, Dart, MediaPipe
 
 ### 🎬 CineFinder
 An Android application for browsing movies, viewing movie details, managing favorite movies, and handling user accounts.
